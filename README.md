@@ -1,6 +1,4 @@
-![I'm hungry](https://github.com/fruitsaIad/dumdum/blob/ceb919756f46ddb68902c47c822e3c11595329d0/cutiora-filters-teal-mustard-20261118-160158.png)
-
-<p align="center"> 𝘸𝘩𝘰’𝘴 𝘵𝘩𝘪𝘴 𝘩𝘢𝘯𝘥𝘴𝘰𝘮𝘦 𝘨𝘢𝘭.../𝘫𝘬
+![I'm hungry](https://github.com/fruitsaIad/dumdum/blob/ec4728ac640743ec5ffa01fda97cf6bd94277c58/140eb096f3f109f6d40925120ed31d1c.jpg)
 
 <p align="center"> 𝜗ৎ
 

@@ -1,5 +1,5 @@
-<p align="left"> ___
-<p align="left"> ___
+<p align="left"> \
+<p align="left"> \
 
 ___
 ___
@@ -11,5 +11,5 @@ ___
 ___
 ___
 
-<p align="right"> ___
-<p align="right"> ___
+<p align="right"> /
+<p align="right"> /

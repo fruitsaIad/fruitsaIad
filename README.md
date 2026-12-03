@@ -1,8 +1,8 @@
-<p align="left"> \
-<p align="left"> \
+<p align="left"> ˙
+<p align="left"> ˙
 
-<p align="right"> /
-<p align="right"> /
+<p align="right"> |
+<p align="right"> |
 
 ___
 ___
@@ -14,8 +14,8 @@ ___
 ___
 ___
 
-<p align="left"> \
-<p align="left"> \
+<p align="left"> ˙
+<p align="left"> ˙
 
-<p align="right"> /
-<p align="right"> /
+<p align="right"> |
+<p align="right"> |
